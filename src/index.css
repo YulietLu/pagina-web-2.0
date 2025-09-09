@@ -1,0 +1,85 @@
+/* Fondo tipo papel solo en inicio/archivos */
+.papel-fondo {
+  background: url("/papel-textura.png") repeat;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+/* Fondo negro estilo terminal solo para sala */
+.sala-fondo {
+  background: black;
+  color: limegreen;
+  min-height: 100vh;
+  padding: 20px;
+  font-family: "Courier New", monospace;
+}
+
+/* Login */
+.login-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background: #111;
+}
+.login-box {
+  background: #222;
+  padding: 30px;
+  border-radius: 8px;
+  color: white;
+  text-align: center;
+  font-family: "Courier New", monospace;
+}
+.login-box input {
+  padding: 8px;
+  margin: 10px;
+  font-family: inherit;
+}
+.login-box button {
+  background: limegreen;
+  border: none;
+  padding: 8px 16px;
+  cursor: pointer;
+  color: black;
+}
+
+/* General */
+.titulo {
+  text-align: center;
+  font-family: "Special Elite", cursive;
+}
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 15px 0;
+}
+.menu button,
+.submenu button,
+.volver {
+  background: #4b2e2e;
+  color: #fff;
+  border: none;
+  padding: 8px 12px;
+  cursor: pointer;
+  font-family: "Special Elite", cursive;
+}
+.menu button:hover,
+.submenu button:hover,
+.volver:hover {
+  background: #6b3e3e;
+}
+.contenido {
+  background: rgba(255, 248, 220, 0.9);
+  border-radius: 6px;
+  padding: 20px;
+  max-width: 800px;
+  margin: auto;
+  font-family: "Special Elite", cursive;
+}
+.terminal {
+  background: black;
+  padding: 20px;
+  border-radius: 6px;
+  font-size: 18px;
+}
